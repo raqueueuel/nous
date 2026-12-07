@@ -1,0 +1,6 @@
+{
+  "name": "NOÛS",
+  "description": "A daily philosophical and mystical companion combining the Thoth Tarot, classical literature, esotericism, and contemplative practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

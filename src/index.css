@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nous-forest: #17271f;
+    --nous-forest-deep: #101c16;
+    --nous-brown: #25201c;
+    --nous-brown-soft: #2e2823;
+    --nous-gold: #c5a66a;
+    --nous-gold-bright: #d9bd84;
+    --nous-parchment: #e9dfc9;
+    --nous-parchment-light: #f3ecdc;
+    --nous-burgundy: #632f39;
+    --nous-sage: #899681;
+    --nous-sage-light: #adb8a6;
+  }
+
+  html {
+    background-color: var(--nous-forest-deep);
+    color: var(--nous-parchment);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 18% 12%, rgba(197, 166, 106, 0.06), transparent 44%),
+      radial-gradient(circle at 84% 24%, rgba(99, 47, 57, 0.14), transparent 46%),
+      linear-gradient(180deg, #121f18 0%, #17271f 45%, #1c1815 100%);
+    color: var(--nous-parchment);
+  }
+
+  h1, h2, h3, h4, .font-serif-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  ::selection {
+    background-color: rgba(197, 166, 106, 0.3);
+    color: #f3ecdc;
+  }
+}
+
+/* Custom Art Nouveau & Manuscript Utilities */
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-ui {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle parchment paper plate for reading panels */
+.parchment-plate {
+  background:
+    radial-gradient(circle at top left, rgba(255, 252, 244, 0.55), transparent 55%),
+    linear-gradient(180deg, #ede4d1 0%, #e4d8be 100%);
+  color: #25201c;
+}
+
+/* Hairline ornamental gold border */
+.nous-frame {
+  border: 1px solid rgba(197, 166, 106, 0.24);
+  box-shadow:
+    0 18px 42px -24px rgba(0, 0, 0, 0.68),
+    inset 0 0 0 1px rgba(197, 166, 106, 0.06);
+}
+
+/* 3D Tarot Card Flip Mechanics */
+.card-perspective {
+  perspective: 1400px;
+}
+
+.card-inner-3d {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-inner-3d.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-face-front,
+.card-face-back {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-face-front {
+  transform: rotateY(180deg);
+}
+
+/* Drop cap for editorial reflections */
+.editorial-drop-cap::first-letter {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 3.1rem;
+  font-weight: 600;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.65rem;
+  margin-top: 0.2rem;
+  color: #c5a66a;
+}
+
+.editorial-drop-cap-dark::first-letter {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 3.1rem;
+  font-weight: 600;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.65rem;
+  margin-top: 0.2rem;
+  color: #632f39;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111b16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 166, 106, 0.28);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 166, 106, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-inner-3d {
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
