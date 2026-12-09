@@ -2,7 +2,7 @@
 
 **A small digital instrument for contemplating the cosmos, exploring symbolism, and cultivating knowledge.**
 
-NOÛS is an Android application that brings together celestial observation, esoteric symbolism, and intellectual exploration in a single environment.
+NOÛS is an Android and web application that brings together celestial observation, esoteric symbolism, and intellectual exploration in a single environment.
 
 Inspired by the ancient Greek concept of *Nous* (νοῦς) - intellect, mind, and the faculty of understanding.
 
@@ -40,9 +40,9 @@ A space for discovering literature across philosophical, esoteric, and related f
 
 ## ✧ Philosophy
 
-NOÛS is built around a simple idea:
+NOÛS is built around a simple idea...
 
-**Knowledge should be explored, not merely consumed.**
+**Knowledge should be explored, not merely consumed. Knowledge should be free and acessible to everyone.**
 
 The application draws inspiration from classical philosophy, astronomy, Hermetic thought, Thelema and other hermetic and esoteric traditions.
 
